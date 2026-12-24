@@ -2,7 +2,15 @@
 
 I build web apps and browser extensions, mostly in TypeScript.
 
-## Featured project
+## Projects
+
+### [Loopkeeper: practice music with YouTube](https://github.com/creyz3e/loopkeeper)
+
+A free, open source Chrome extension for singers and musicians. It changes a song's key, slows it down and loops the hard parts, then remembers the setup for each song.
+
+[![The Loopkeeper bar under a video, with the key raised, the speed at 75 percent and three named loops](https://raw.githubusercontent.com/creyz3e/loopkeeper/main/store/1-practice.png)](https://github.com/creyz3e/loopkeeper)
+
+**[Website](https://loopkeeper-app.pages.dev)** · **[Report a problem or suggest an idea](https://github.com/creyz3e/loopkeeper/issues)**
 
 ### [Calm Chat: readable chat for Twitch and Kick](https://github.com/creyz3e/twitch-kick-calm-chat)
 
@@ -14,4 +22,8 @@ A free, open source browser extension for anyone who finds live chat too fast to
 
 ## What I use
 
-TypeScript · JavaScript · HTML and CSS · Browser extension APIs · Playwright · GitHub Actions
+TypeScript · JavaScript · HTML and CSS · Browser extension APIs · Web Audio · Playwright · GitHub Actions
+
+## Contact
+
+Add **crey_0** on Discord, or open an issue on any project.
