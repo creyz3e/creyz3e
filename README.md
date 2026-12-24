@@ -10,7 +10,7 @@ A free, open source Chrome extension for singers and musicians. It changes a son
 
 [![The Loopkeeper bar under a video, with the key raised, the speed at 75 percent and three named loops](https://raw.githubusercontent.com/creyz3e/loopkeeper/main/store/1-practice.png)](https://github.com/creyz3e/loopkeeper)
 
-**[Website](https://loopkeeper-app.pages.dev)** · **[Report a problem or suggest an idea](https://github.com/creyz3e/loopkeeper/issues)**
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/loopkeeper-change-key-slo/emiolciadmnhkcojbbpeclkajbhlokjb)** · **[Website](https://loopkeeper-app.pages.dev)** · **[Report a problem or suggest an idea](https://github.com/creyz3e/loopkeeper/issues)**
 
 ### [Calm Chat: readable chat for Twitch and Kick](https://github.com/creyz3e/twitch-kick-calm-chat)
 
