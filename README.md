@@ -1,4 +1,4 @@
-# Hi, I'm Crey
+# Hi, I'm creyz3e
 
 I build web apps and browser extensions, mostly in TypeScript.
 
