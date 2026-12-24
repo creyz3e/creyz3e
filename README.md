@@ -18,7 +18,7 @@ A free, open source browser extension for anyone who finds live chat too fast to
 
 [![Calm Chat next to a normal chat](https://raw.githubusercontent.com/creyz3e/twitch-kick-calm-chat/main/docs/demo.gif)](https://github.com/creyz3e/twitch-kick-calm-chat)
 
-**[Download](https://github.com/creyz3e/twitch-kick-calm-chat/releases/latest)** · **[Report a problem or suggest an idea](https://github.com/creyz3e/twitch-kick-calm-chat/issues)**
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/calm-chat-readable-chat-f/gkjgahmigjbjbfbpajfannaaofcobfak)** · **[Report a problem or suggest an idea](https://github.com/creyz3e/twitch-kick-calm-chat/issues)**
 
 ## What I use
 
