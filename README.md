@@ -4,6 +4,14 @@ I build web apps and browser extensions, mostly in TypeScript.
 
 ## Projects
 
+### [Dogear: a reading companion for AO3](https://github.com/creyz3e/dogear)
+
+A free, open source Chrome extension for people who read on Archive of Our Own. It fades the fics you've read, takes you back to the line where you stopped, and turns your month or year into a card you can share.
+
+[![An example card: 142 stories, 6.2 million words, and a shelf with one book per story](https://raw.githubusercontent.com/creyz3e/dogear/main/store/1-card.png)](https://github.com/creyz3e/dogear)
+
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/dogear-reading-companion/jkdklmnbocpfadoholbleihlenakbfhg)** · **[Website](https://dogear-app.pages.dev)** · **[Report a problem or suggest an idea](https://github.com/creyz3e/dogear/issues)**
+
 ### [Loopkeeper: practice music with YouTube](https://github.com/creyz3e/loopkeeper)
 
 A free, open source Chrome extension for singers and musicians. It changes a song's key, slows it down and loops the hard parts, then remembers the setup for each song.
